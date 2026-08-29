@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SIMPLE LETTER FOR MY SPECIAL PERSON</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(135deg, #ffd6e8, #fff1f7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+/* Floating hearts */
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 25px;
+    animation: float 7s linear infinite;
+    pointer-events: none;
+}
+
+.heart:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.heart:nth-child(2) {
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.heart:nth-child(3) {
+    left: 55%;
+    animation-delay: 4s;
+}
+
+.heart:nth-child(4) {
+    left: 80%;
+    animation-delay: 1s;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Letter */
+.container {
+    width: 100%;
+    max-width: 430px;
+    z-index: 2;
+}
+
+.envelope {
+    background: white;
+    border-radius: 25px;
+    padding: 30px 22px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(150, 70, 100, 0.2);
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.emoji {
+    font-size: 65px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+h1 {
+    color: #e83e8c;
+    margin: 15px 0;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Button */
+button {
+    border: none;
+    background: #ff5c9d;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 92, 157, 0.3);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Hidden letter */
+.letter {
+    display: none;
+    margin-top: 25px;
+    text-align: left;
+    background: #fff8fb;
+    padding: 22px;
+    border-radius: 18px;
+    line-height: 1.8;
+    color: #4d3541;
+    animation: letterOpen 1s ease;
+}
+
+@keyframes letterOpen {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.signature {
+    margin-top: 20px;
+    text-align: right;
+    color: #e83e8c;
+    font-weight: bold;
+}
+
+/* Typing effect */
+.typing {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid #e83e8c;
+    animation: typing 3s steps(30), blink .7s infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+@media (max-width: 400px) {
+    .envelope {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .letter {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<div class="heart">💗</div>
+<div class="heart">💕</div>
+<div class="heart">💖</div>
+<div class="heart">💞</div>
+
+<div class="container">
+
+    <div class="envelope">
+
+        <div class="emoji">💌</div>
+
+        <h1>For You 💗</h1>
+
+        <p class="subtitle">
+            I have something I want to tell you...
+        </p>
+
+        <button onclick="openLetter()">
+            Open My Letter 💌
+        </button>
+
+        <div class="letter" id="letter">
+
+            <h3 class="typing">
+                Dear Ela Joyce.
+            </h3>
+
+            <br>
+
+            <p>
+              
+            </p>
+
+            <br>
+
+            <p>
+           Diko alam kung pano ko sasabihin sayo to ng maayos kasi ewan ang gulo din
+              kasi eh
+            </p>
+
+            <br>
+
+            <p>
+              Ikaw lng yung babaeng kumausap sakin ng maayod kahit na may halong kabaliwan yung ugali mo opo
+              uhm gusto kolng sabihin sayo na sobra kong na appreciate lahat ng pag iintindi mo sakin
+              at yubg pangungulit mo and pag bibigay ng oras sakin.Kahit na natatakot ka mag risk for me
+              umamin ka parin diba like diba hanep di ako makapaniwala.
+            </p>
+
+            <br>
+
+            <p>
+              And ayun nga gusto na kitang ligawan sa totoo lng pero may side na gusto pa kitang makilala pa
+              ng sobra ayaw ko kasi na liligawan agad kita eh 2 weeks plng nmn tayo nag uusap
+              pero i want to risk it na kahit may kaba na nararandaman ewan koba bat ganto ako mag isip 
+              siguro mas iniisip ko yung kinabukasan mo at mag focus ka muna sa sarili mo.
+            </p>
+          
+          <br>
+          
+          <p> Sana Ma appreciate motong simpleng gawa ko kahit na di ako magaling masyado mag isip ng mga sasabihin
+            at kung pano ko mabibigay yung effort na gusto mo at sana soon maligawan na kita sa personal mismo
+            sana nga lng haha natatakot kasi ako na baka mamaya di ako tanggap ng fam mo ayun lng mwuahh iloveyouuusomuchhhh
+            
+          </p>
+              
+ 
+
+            <p class="signature">
+                — From REIJIN
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function openLetter() {
+
+    const letter = document.getElementById("letter");
+
+    letter.style.display = "block";
+
+    // Change button text
+    event.target.innerHTML = "Letter Opened 💗";
+
+    // Create extra hearts
+    for (let i = 0; i < 10; i++) {
+
+        let heart = document.createElement("div");
+
+        heart.innerHTML = "💗";
+
+        heart.style.position = "fixed";
+        heart.style.left = Math.random() * 100 + "%";
+        heart.style.bottom = "0";
+        heart.style.fontSize = "20px";
+        heart.style.animation = "float 4s linear";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 4000);
+    }
+}
+
+</script>
+
+</body>
+</html>
